@@ -1,1 +1,3 @@
-Welcome to the elastic-scout-driver wiki!
+## Contents
+
+* [Lumen installation](https://github.com/babenkoivan/elastic-scout-driver/wiki/Lumen-Installation)
