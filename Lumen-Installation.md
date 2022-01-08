@@ -52,10 +52,6 @@ $app->instance('path.config', app()->basePath() . '/config');
 
 $app->withEloquent();
 $app->withFacades();
-
-foreach ((new ElasticScoutDriver\ServiceProvider($app))->bindings as $abstract => $concrete) {
-    $app->bind($abstract, $concrete);
-}
 ```
 
 * Register service providers under the _Register Service Providers_ section in **bootstrap/app.php**
